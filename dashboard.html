@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SkillBridge Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <h1>Student Dashboard</h1>
+
+    <h2>Registered Students</h2>
+<div class="student-count">
+    <h3>total Registered students</h3>
+    <h1>{{ total_students }}</h1>
+</div>
+    {% for student in students %}
+        <p>
+            Name: {{ student[1] }} <br>
+            Skills: {{ student[2] }}
+        </p>
+    {% endfor %}
+
+    <a href="/">Go Back</a>
+
+</body>
+</html>
